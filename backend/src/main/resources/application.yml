@@ -1,0 +1,21 @@
+# Spring Boot Application Configuration
+# This file configures how our application runs
+
+spring:
+  application:
+    name: smartsplit-backend
+
+# Server Configuration
+server:
+  port: 8080  # Backend will run on http://localhost:8080
+  error:
+    include-message: always
+    include-stacktrace: on_param
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.smartsplit: DEBUG  # Show debug logs for our application
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
